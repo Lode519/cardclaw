@@ -17,12 +17,12 @@ jobs:
         with:
           esp_idf_version: v5.5
           target: esp32s3
-          command: idf.py set-target esp32s3 && idf.py build && idf.py merge-bin -o build/cardclaw-merged.bin
+          command: idf.py set-target esp32s3 && idf.py build && idf.py merge-bin -o cardclaw-merged.bin
 
       - name: Upload firmware binaries
         uses: actions/upload-artifact@v4
         with:
           name: cardclaw-firmware
           path: |
-            build/cardclaw.bin
+            build/zclaw.bin
             build/cardclaw-merged.bin

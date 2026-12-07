@@ -19,10 +19,10 @@ jobs:
             cat << 'EOF' > nvs.csv
             key,type,encoding,value
             zclaw,namespace,,
-            wifi_ssid,data,string,YOUR_WIFI_NAME
-            wifi_pass,data,string,YOUR_WIFI_PASSWORD
+            wifi_ssid,data,string,telenet-ERM805
+            wifi_pass,data,string,Ekn@Steov%81%
             llm_backend,data,string,openai
-            api_key,data,string,YOUR_API_KEY
+            api_key,data,string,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
             llm_model,data,string,gpt-4o-mini
             EOF
             python $IDF_PATH/components/nvs_flash/nvs_partition_generator/nvs_partition_gen.py generate nvs.csv nvs.bin 0x6000
